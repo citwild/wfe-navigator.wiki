@@ -3,7 +3,7 @@
 * [React](https://reactjs.org/)
 
 ### Back-end Libraries
-* [Knex](https://knexjs.org/)
+* [Knex](https://knexjs.org/) - use with SQLite 
 
 ### Front-end Libraries
 * [D3.js](https://d3js.org/) - base library for D3
