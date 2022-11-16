@@ -1,6 +1,8 @@
-### Stack Information
+### Stack Information 
 * [ElectronJS](https://www.electronjs.org/)
-* [React](https://reactjs.org/)
+* [React](https://reactjs.org/) 
+
+_**note: ported over to use [Electron React Boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate) for ease of packaging_
 
 ### Back-end Libraries
 * [Knex](https://knexjs.org/) - use with SQLite 
