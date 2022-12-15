@@ -1,4 +1,4 @@
-## Stack Information 
+# Stack Information 
 * [ElectronJS](https://www.electronjs.org/)
 * [React](https://reactjs.org/) 
 
