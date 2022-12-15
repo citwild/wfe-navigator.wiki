@@ -21,6 +21,21 @@ where the query builder's fields can be specified following this [format](https:
 ## Save/Load application state
 
 ## Querying the database
+Note that SQLite is case-sensitive. 
+
+Using the [React Query Builder](https://react-querybuilder.js.org/), there is a set of [operators available by default](https://react-querybuilder.js.org/docs/api/querybuilder#operators). The following are some pointers of what they are equivalent to:
+```
+contains            : '%value%'
+beginsWith          : 'value%'
+endsWith            : '%value'
+doesNotContain
+doesNotBeginWith
+doesNotEndWith
+in
+notIn
+between
+notBetween
+```
 
 ## Add/Remove streams to timeline view
 
