@@ -25,16 +25,16 @@ Note that SQLite is case-sensitive.
 
 Using the [React Query Builder](https://react-querybuilder.js.org/), there is a set of [operators available by default](https://react-querybuilder.js.org/docs/api/querybuilder#operators). The following are some pointers of what they are equivalent to:
 ```
-contains            : '%value%'
-beginsWith          : 'value%'
-endsWith            : '%value'
-doesNotContain
-doesNotBeginWith
-doesNotEndWith
-in
-notIn
-between
-notBetween
+contains            : LIKE '%value%'
+beginsWith          : LIKE 'value%'
+endsWith            : LIKE '%value'
+doesNotContain      : NOT LIKE '%value%'
+doesNotBeginWith    : NOT LIKE 'value%'
+doesNotEndWith      : NOT LIKE '%value'
+in                  : IN ('value1', 'value2')
+notIn               : NOT IN ('value1', 'value2')
+between             : BETWEEN 'value1' AND 'value2'         // takes only 2 values
+notBetween          : NOT BETWEEN 'value1' AND 'value2'     // takes only 2 values
 ```
 
 ## Add/Remove streams to timeline view
