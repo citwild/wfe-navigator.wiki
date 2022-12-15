@@ -1,4 +1,22 @@
 ## Configuration 
+When the application starts, user will be prompted with a dialog to select a wfe-navigator configuration file.
+
+config file must use the `.config.wfen` extension, and uses the following format:
+```js
+{
+  "database": {
+    "filePath": "C:/path/to/database.db",  // escape each backslash
+    "client": "sqlite3"
+  },
+  "media": {
+    "directoryPath": "C:/path/to/media/directory"
+  },
+  "querybuilder" : {
+    "fields" : []   //follows queryBuilder's format
+  }
+}
+```
+where the query builder's fields can be specified following this [format](https://react-querybuilder.js.org/docs/api/valueeditor#example)
 
 ## Save/Load application state
 
