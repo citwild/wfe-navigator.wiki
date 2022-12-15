@@ -11,7 +11,7 @@ This [web audio playground](https://webaudioplayground.appspot.com/) is a very h
 
 # Query Builder
 ## Case-sensitivity
-SQLite is case-sensitive by default. We can usually use `COLLATE NOCASE' after each condition statement to make a case-insensitive query, but with the use of query builder, this is not viable. [React Query Builder](https://react-querybuilder.js.org/) comes with a set of [operators available by default](https://react-querybuilder.js.org/docs/api/querybuilder#operators). The following are some pointers of what they are equivalent to:
+SQLite is case-sensitive by default. We can usually use `COLLATE NOCASE` after each condition statement to make a case-insensitive query, but with the use of query builder, this is not viable. [React Query Builder](https://react-querybuilder.js.org/) comes with a set of [operators available by default](https://react-querybuilder.js.org/docs/api/querybuilder#operators). The following are some pointers of what they are equivalent to:
 ```
 contains            : '%value%'
 beginsWith          : 'value%'
