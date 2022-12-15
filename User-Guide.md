@@ -21,7 +21,7 @@ where the query builder's fields can be specified following this [format](https:
 ## Save/Load application state
 
 ## Querying the database
-Note that SQLite is case-sensitive. 
+Note that SQLite is case-sensitive, and the query builder in WFE-Navigator does not support case-insensitive queries.
 
 Using the [React Query Builder](https://react-querybuilder.js.org/), there is a set of [operators available by default](https://react-querybuilder.js.org/docs/api/querybuilder#operators). The following are some pointers of what they are equivalent to:
 ```
