@@ -8,3 +8,21 @@ When 2 or more files overlap in the same stream, the **file with the earliest st
 The audio is controlled using the native [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API). The AudioContext output is created at the root component level. Each media component added is an additional channel that passes through the gain node and panner node to connect to the audio source, which resides in the component with the media player. 
 
 This [web audio playground](https://webaudioplayground.appspot.com/) is a very helpful visual demo of this API.
+
+# Query Builder
+## Case-sensitivity
+SQLite is case-sensitive by default. We can usually use `COLLATE NOCASE' after each condition statement to make a case-insensitive query, but with the use of query builder, this is not viable. [React Query Builder](https://react-querybuilder.js.org/) comes with a set of [operators available by default](https://react-querybuilder.js.org/docs/api/querybuilder#operators). The following are some pointers of what they are equivalent to:
+```
+contains            : '%value%'
+beginsWith          : 'value%'
+endsWith            : '%value'
+doesNotContain
+doesNotBeginWith
+doesNotEndWith
+in
+notIn
+between
+notBetween
+```
+
+## Add/Remove streams to timeline view
