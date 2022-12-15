@@ -5,7 +5,7 @@ When 2 or more files overlap in the same stream, the **file with the earliest st
 
 # Media 
 ## Audio controls
-The audio is controlled using the native [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API). The AudioContext output is created at the root component level. Each media component added is an additional channel that passes through its own gain node and panner node to connect to the audio source, which resides in the component with a media player. 
+The audio is controlled using the native [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API). The AudioContext output is created at the root component level, where every audio channel will converge to. Each media component added is an additional channel that passes through its own gain node and panner node to connect to the audio source, which resides in the component with a media player. 
 
 This [web audio playground](https://webaudioplayground.appspot.com/) is a very helpful visual demo of this API.
 
