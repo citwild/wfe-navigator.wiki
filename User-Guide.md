@@ -31,7 +31,18 @@ config file must use the `.config.wfen` extension, and uses the following format
   }
 }
 ```
-where the query builder's fields can be specified following this [format](https://react-querybuilder.js.org/docs/api/valueeditor#example)
+where the **querybuilder** object can be specified following this [format](https://react-querybuilder.js.org/docs/api/valueeditor#example), and **fileConfig** object specifies the actual file path/name/type for the player to read if different from that in the database. This specification must be done conditionally, 
+
+i.e.
+```
+  {
+    "fileProp": "media_type",
+    "propValue": "audio",
+    "prefix": "",
+    "suffix": "-compressed"
+  }
+```
+is equivalent to adding `-compressed` to the end of the file name for every file with `media_type` value of `audio`.
 
 ## Save/Load application state
 
