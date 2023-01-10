@@ -9,7 +9,22 @@ config file must use the `.config.wfen` extension, and uses the following format
     "client": "sqlite3"
   },
   "media": {
-    "directoryPath": "C:/path/to/media/directory"
+    "directoryPath": "C:/path/to/media/directory",
+    "fileConfig": [                 
+      {
+        "fileProp": "media_type",   //name of property to be compared
+        "propValue": "video",       //value of aforementioned property
+        "prefix": "",               //prefix to add to base_name
+        "suffix": "-320"            //suffix to add to base_name
+      },
+      {
+        "fileProp": "media_type",
+        "propValue": "audio",
+        "prefix": "",
+        "suffix": "-64",
+        "ext" : "mp3"               //extension of actual media file if different from specified in the database
+      }
+    ]
   },
   "querybuilder" : {
     "fields" : []   //follows queryBuilder's format
